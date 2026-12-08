@@ -11,8 +11,8 @@ on:
 
 env:
   JDK_MAJOR_VERSION: 27
-  JDK_TARBALL_URL: https://github.com/openjdk/jdk27u/archive/refs/tags/jdk-27.0.1.0.3+1.tar.gz
-  PKG_NAME_AND_VERSION: openjdk-27_27.0.1.0.3+1
+  JDK_TARBALL_URL: https://github.com/openjdk/jdk27u/archive/refs/tags/jdk-27.0.1.1+4.tar.gz
+  PKG_NAME_AND_VERSION: openjdk-27_27.0.1.1+4
 
 permissions:
   contents: read

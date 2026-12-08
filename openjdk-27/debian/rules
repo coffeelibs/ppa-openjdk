@@ -5,7 +5,7 @@
 #export DH_VERBOSE=1
 
 BOOT_JDK_PATH = /usr/lib/jvm/java-26-coffeelibs
-JDK_VERSION = 27.0.1.0.3+1
+JDK_VERSION = 27.0.1.1+4
 VENDOR_URL = https://github.com/coffeelibs/ppa-openjdk
 VENDOR_BUG_URL = https://github.com/coffeelibs/ppa-openjdk/issues
 

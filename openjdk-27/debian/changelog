@@ -1,3 +1,10 @@
+openjdk-27 (27.0.1.1+4-0ppa1) jammy; urgency=high
+
+  * OpenJDK 27.0.1.1 release, build 4.
+  * see https://jdk.java.net/27/release-notes
+
+ -- Cryptobot <releases@cryptomator.org>  Tue, 08 Dec 2026 13:01:43 +0100
+
 openjdk-27 (27.0.1.0.3+1-0ppa1) jammy; urgency=low
 
   * see https://jdk.java.net/27/release-notes
